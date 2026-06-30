@@ -1,80 +1,72 @@
-<div class="content-section" style="padding: 30px;">
-    <div class="section-header" style="margin-bottom: 25px;">
-        <h2 style="font-size: 24px; font-weight: 700; color: #333; margin-bottom: 5px;">⭐ Xem Đánh Giá</h2>
-        <p style="font-size: 14px; color: #777;">Phản hồi từ khách hàng về dịch vụ và món ăn của bạn</p>
+<div class="reviews-container">
+    <div class="reviews-header">
+        <h2>⭐ Xem Đánh Giá</h2>
+        <p>Phản hồi từ khách hàng về dịch vụ và món ăn của bạn</p>
     </div>
 
-    <div style="display: flex; gap: 40px; margin-bottom: 30px; background: white; padding: 30px; border-radius: 12px; box-shadow: 0 2px 5px rgba(0,0,0,0.05); align-items: center;">
-        <div style="text-align: center; min-width: 150px; border-right: 1px solid #eee; padding-right: 40px;">
-            <div style="font-size: 48px; font-weight: 700; color: #ff9800; line-height: 1;">4.8</div>
-            <div style="color: #ff9800; font-size: 18px; margin: 10px 0;">
+    <div class="reviews-summary">
+        <div class="rating-overall">
+            <div class="rating-score">4.8</div>
+            <div class="rating-stars">
                 <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
             </div>
-            <div style="color: #777; font-size: 13px;">Dựa trên 124 đánh giá</div>
+            <div class="rating-count">Dựa trên 124 đánh giá</div>
         </div>
-        <div style="flex-grow: 1;">
-            <!-- Progress bars -->
-            <div style="display: flex; align-items: center; margin-bottom: 8px;">
-                <span style="width: 35px; font-size: 14px; color: #555; font-weight: 500;">5 <i class="fas fa-star" style="color:#ff9800; font-size:12px;"></i></span>
-                <div style="flex-grow: 1; height: 8px; background: #eee; border-radius: 4px; margin: 0 15px; overflow: hidden;">
-                    <div style="width: 85%; height: 100%; background: #ff9800;"></div>
-                </div>
-                <span style="width: 40px; text-align: right; color:#777; font-size:13px;">85%</span>
+        <div class="rating-bars">
+            <div class="rating-bar-item">
+                <span>5 <i class="fas fa-star"></i></span>
+                <div class="bar-bg"><div class="bar-fill" style="width: 85%;"></div></div>
+                <span class="bar-percent">85%</span>
             </div>
-            <div style="display: flex; align-items: center; margin-bottom: 8px;">
-                <span style="width: 35px; font-size: 14px; color: #555; font-weight: 500;">4 <i class="fas fa-star" style="color:#ff9800; font-size:12px;"></i></span>
-                <div style="flex-grow: 1; height: 8px; background: #eee; border-radius: 4px; margin: 0 15px; overflow: hidden;">
-                    <div style="width: 10%; height: 100%; background: #ff9800;"></div>
-                </div>
-                <span style="width: 40px; text-align: right; color:#777; font-size:13px;">10%</span>
+            <div class="rating-bar-item">
+                <span>4 <i class="fas fa-star"></i></span>
+                <div class="bar-bg"><div class="bar-fill" style="width: 10%;"></div></div>
+                <span class="bar-percent">10%</span>
             </div>
-            <div style="display: flex; align-items: center; margin-bottom: 8px;">
-                <span style="width: 35px; font-size: 14px; color: #555; font-weight: 500;">3 <i class="fas fa-star" style="color:#ff9800; font-size:12px;"></i></span>
-                <div style="flex-grow: 1; height: 8px; background: #eee; border-radius: 4px; margin: 0 15px; overflow: hidden;">
-                    <div style="width: 5%; height: 100%; background: #ff9800;"></div>
-                </div>
-                <span style="width: 40px; text-align: right; color:#777; font-size:13px;">5%</span>
+            <div class="rating-bar-item">
+                <span>3 <i class="fas fa-star"></i></span>
+                <div class="bar-bg"><div class="bar-fill" style="width: 5%;"></div></div>
+                <span class="bar-percent">5%</span>
             </div>
         </div>
     </div>
 
-    <!-- Review Items -->
-    <div style="background: white; border-radius: 12px; box-shadow: 0 2px 5px rgba(0,0,0,0.05); overflow: hidden;">
+    <div class="reviews-list">
         <!-- Review 1 -->
-        <div style="padding: 25px; border-bottom: 1px solid #eee;">
-            <div style="display: flex; justify-content: space-between; margin-bottom: 15px;">
-                <div style="display: flex; gap: 15px; align-items: center;">
-                    <div style="width: 45px; height: 45px; background: #4caf50; color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 18px;">L</div>
+        <div class="review-item">
+            <div class="review-meta">
+                <div class="reviewer-info">
+                    <div class="reviewer-avatar">L</div>
                     <div>
-                        <div style="font-weight: 600; color: #333; font-size: 15px;">Chị Lan</div>
-                        <div style="color: #ff9800; font-size: 12px; margin-top: 3px;"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                        <div class="reviewer-name">Chị Lan</div>
+                        <div class="review-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
                     </div>
                 </div>
-                <div style="color: #999; font-size: 13px;">2 ngày trước</div>
+                <div class="review-time">2 ngày trước</div>
             </div>
-            <p style="color: #555; line-height: 1.6; font-size: 15px; margin-bottom: 15px;">Homestay rất sạch sẽ, chủ nhà cực kỳ thân thiện. Món lẩu mắm cá linh rất ngon, đậm chất miền Tây. Chắc chắn sẽ quay lại!</p>
-            <div style="color: #777; font-size: 13px; background: #f9f9f9; padding: 8px 12px; border-radius: 6px; display: inline-block; border: 1px solid #eee;">Dịch vụ đã dùng: Phòng Gỗ View Sông, Lẩu mắm cá lình</div>
-            <div style="margin-top: 15px;">
-                <button style="background: none; border: 1px solid #ddd; padding: 8px 20px; border-radius: 20px; color: #555; cursor: pointer; font-size: 13px; font-weight: 500;">Phản hồi</button>
+            <p class="review-text">Homestay rất sạch sẽ, chủ nhà cực kỳ thân thiện. Món lẩu mắm cá linh rất ngon, đậm chất miền Tây. Chắc chắn sẽ quay lại!</p>
+            <div class="review-service">Dịch vụ đã dùng: Phòng Gỗ View Sông, Lẩu mắm cá lình</div>
+            <div class="review-actions">
+                <button class="btn-reply">Phản hồi</button>
             </div>
         </div>
 
         <!-- Review 2 -->
-        <div style="padding: 25px;">
-            <div style="display: flex; justify-content: space-between; margin-bottom: 15px;">
-                <div style="display: flex; gap: 15px; align-items: center;">
-                    <div style="width: 45px; height: 45px; background: #2196f3; color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 18px;">M</div>
+        <div class="review-item">
+            <div class="review-meta">
+                <div class="reviewer-info">
+                    <div class="reviewer-avatar blue-avatar">M</div>
                     <div>
-                        <div style="font-weight: 600; color: #333; font-size: 15px;">Anh Minh</div>
-                        <div style="color: #ff9800; font-size: 12px; margin-top: 3px;"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i></div>
+                        <div class="reviewer-name">Anh Minh</div>
+                        <div class="review-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i></div>
                     </div>
                 </div>
-                <div style="color: #999; font-size: 13px;">1 tuần trước</div>
+                <div class="review-time">1 tuần trước</div>
             </div>
-            <p style="color: #555; line-height: 1.6; font-size: 15px; margin-bottom: 15px;">Không gian yên tĩnh, thoáng mát. Tuy nhiên buổi tối hơi nhiều muỗi, chủ nhà nên chuẩn bị thêm nhang muỗi cho khách.</p>
-            <div style="color: #777; font-size: 13px; background: #f9f9f9; padding: 8px 12px; border-radius: 6px; display: inline-block; border: 1px solid #eee;">Dịch vụ đã dùng: Cháo xuông hài sen</div>
-            <div style="margin-top: 15px;">
-                <button style="background: none; border: 1px solid #ddd; padding: 8px 20px; border-radius: 20px; color: #555; cursor: pointer; font-size: 13px; font-weight: 500;">Phản hồi</button>
+            <p class="review-text">Không gian yên tĩnh, thoáng mát. Tuy nhiên buổi tối hơi nhiều muỗi, chủ nhà nên chuẩn bị thêm nhang muỗi cho khách.</p>
+            <div class="review-service">Dịch vụ đã dùng: Cháo xuông hài sen</div>
+            <div class="review-actions">
+                <button class="btn-reply">Phản hồi</button>
             </div>
         </div>
     </div>

@@ -1,1 +1,73 @@
-/* Inline styles are used in finance.html to preserve the original design. */
+.finance-container {
+    padding: 30px;
+}
+
+.finance-header {
+    margin-bottom: 25px;
+}
+
+.finance-header h2 {
+    font-size: 24px;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.finance-header p {
+    font-size: 14px;
+    color: #777;
+}
+
+.finance-actions {
+    margin-bottom: 25px;
+    display: flex;
+    gap: 10px;
+}
+
+.finance-actions .btn-action {
+    padding: 10px 20px;
+    font-size: 14px;
+}
+
+.finance-table-wrapper {
+    background: white;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.section-title {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.finance-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.finance-table th {
+    padding: 15px;
+    text-align: left;
+    font-weight: 600;
+    color: #777;
+    border-bottom: 2px solid #eee;
+}
+
+.finance-table td {
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+}
+
+.amount-positive {
+    color: #4caf50;
+    font-weight: 700;
+}
+
+.amount-negative {
+    color: #f44336;
+    font-weight: 700;
+}
