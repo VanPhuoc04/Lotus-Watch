@@ -1,0 +1,53 @@
+/* Layout lưới cho thẻ giảm giá */
+.coupons-page-header { display: flex; justify-content: space-between; align-items: center; padding: 0 30px; margin: 20px 0 25px; }
+.btn-add-coupon { background: #2e7d32; color: white; padding: 10px 20px; border-radius: 6px; border: none; font-weight: 600; cursor: pointer; display: flex; gap: 8px; align-items: center; }
+
+.coupons-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; padding: 0 30px; }
+
+.coupon-card { background: #fff; padding: 20px; border-radius: 12px; box-shadow: 0 1px 4px rgba(0,0,0,0.05); border: 1px solid #eee; position: relative; }
+.coupon-card.expired { opacity: 0.7; }
+
+.coupon-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px; }
+.delete-icon { color: #ccc; cursor: pointer; font-size: 14px; }
+.delete-icon:hover { color: #f44336; }
+
+.coupon-code { font-size: 18px; font-weight: 700; color: #2e7d32; margin-bottom: 5px; }
+.coupon-desc { font-size: 13px; color: #777; margin-bottom: 10px; }
+.coupon-value { font-size: 28px; font-weight: 700; color: #333; margin-bottom: 5px; }
+.coupon-min { font-size: 12px; color: #777; margin-bottom: 15px; }
+
+.coupon-bar { height: 6px; background: #eee; border-radius: 3px; overflow: hidden; margin-bottom: 10px; }
+.bar-progress { height: 100%; border-radius: 3px; }
+.bg-success { background: #2e7d32; }
+.bg-muted { background: #ccc; }
+
+.coupon-footer { display: flex; justify-content: space-between; font-size: 11px; color: #888; margin-top: 10px; }
+
+/* Modal Styles */
+.modal { display: none; position: fixed; z-index: 1000; left: 0; top: 0; width: 100%; height: 100%; background-color: rgba(0,0,0,0.4); }
+.modal.active { display: flex; align-items: center; justify-content: center; }
+
+.modal-content { background-color: #fefefe; padding: 0; border-radius: 12px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); width: 90%; max-width: 500px; animation: slideIn 0.3s ease-out; }
+
+@keyframes slideIn { from { transform: translateY(-50px); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
+
+.modal-header { display: flex; justify-content: space-between; align-items: center; padding: 20px; border-bottom: 1px solid #eee; }
+.modal-header h3 { margin: 0; font-size: 18px; font-weight: 600; }
+.close-modal { font-size: 28px; cursor: pointer; color: #aaa; }
+.close-modal:hover { color: #000; }
+
+.modal-body { padding: 25px; }
+
+.form-group { margin-bottom: 20px; }
+.form-group label { display: block; font-size: 13px; font-weight: 600; margin-bottom: 8px; color: #333; }
+.form-input { width: 100%; padding: 10px 12px; border: 1px solid #ddd; border-radius: 6px; font-size: 14px; box-sizing: border-box; font-family: inherit; }
+.form-input:focus { outline: none; border-color: #2e7d32; box-shadow: 0 0 0 3px rgba(46,125,50,0.1); }
+.form-input:readonly { background-color: #f5f5f5; color: #999; cursor: not-allowed; }
+
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; }
+
+.modal-footer { display: flex; gap: 10px; padding: 15px 25px; border-top: 1px solid #eee; justify-content: flex-end; }
+.btn-cancel { background: #f0f0f0; color: #333; padding: 10px 20px; border-radius: 6px; border: none; cursor: pointer; font-weight: 600; }
+.btn-cancel:hover { background: #e0e0e0; }
+.btn-save { background: #2e7d32; color: white; padding: 10px 20px; border-radius: 6px; border: none; cursor: pointer; font-weight: 600; }
+.btn-save:hover { background: #256427; }

@@ -1,0 +1,138 @@
+<div class="finance-content">
+<div class="finance-page-header">
+    <div>
+        <h2 class="finance-title">Tài Chính & Thanh Toán</h2>
+        <p class="finance-subtitle">Quản lý doanh thu và thanh toán cho chủ nhà</p>
+    </div>
+    <button class="btn-export"><i class="fas fa-download"></i> Xuất sao kê</button>
+</div>
+
+<div class="finance-stats-grid">
+    <div class="finance-stat-card">
+        <div class="stat-label">Doanh thu tháng này</div>
+        <div class="stat-value text-success">đ92.450.000</div>
+        <div class="stat-bar"><div class="stat-progress bg-success" style="width: 70%;"></div></div>
+    </div>
+    <div class="finance-stat-card">
+        <div class="stat-label">Chờ thanh toán</div>
+        <div class="stat-value text-warning">đ18.320.000</div>
+        <div class="stat-bar"><div class="stat-progress bg-warning" style="width: 30%;"></div></div>
+    </div>
+    <div class="finance-stat-card">
+        <div class="stat-label">Đã thanh toán</div>
+        <div class="stat-value text-success">đ74.130.000</div>
+        <div class="stat-bar"><div class="stat-progress bg-success" style="width: 60%;"></div></div>
+    </div>
+    <div class="finance-stat-card">
+        <div class="stat-label">Hoàn tiền</div>
+        <div class="stat-value text-danger">đ2.400.000</div>
+        <div class="stat-bar"><div class="stat-progress bg-danger" style="width: 15%;"></div></div>
+    </div>
+</div>
+
+<div class="card finance-chart-card">
+    <h3 class="card-title">Biểu đồ doanh thu 8 tháng</h3>
+    <div class="chart-wrapper">
+        <canvas id="financeBarChart"></canvas>
+    </div>
+</div>
+
+<div class="card table-card">
+    <h3 class="card-title">Lịch sử thanh toán cho chủ nhà</h3>
+    <div class="table-container-inner">
+        <table class="data-table">
+            <thead>
+                <tr>
+                    <th>CHỦ NHÀ</th>
+                    <th>KỲ THANH TOÁN</th>
+                    <th>SỐ ĐƠN</th>
+                    <th>SỐ TIỀN</th>
+                    <th>TRẠNG THÁI</th>
+                    <th>THAO TÁC</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>
+                        <div class="user-info">
+                            <div class="avatar-circle avatar-1">VH</div>
+                            <div class="user-name">Nguyễn Văn Hùng</div>
+                        </div>
+                    </td>
+                    <td class="text-muted">T6/2026</td>
+                    <td><strong>14</strong></td>
+                    <td><strong>38.200.000đ</strong></td>
+                    <td><span class="status-pill success-light">Đã thanh toán</span></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>
+                        <div class="user-info">
+                            <div class="avatar-circle avatar-2">VT</div>
+                            <div class="user-name">Bùi Văn Tài</div>
+                        </div>
+                    </td>
+                    <td class="text-muted">T6/2026</td>
+                    <td><strong>22</strong></td>
+                    <td><strong>62.100.000đ</strong></td>
+                    <td><span class="status-pill success-light">Đã thanh toán</span></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>
+                        <div class="user-info">
+                            <div class="avatar-circle avatar-3">TH</div>
+                            <div class="user-name">Lê Thị Hoa</div>
+                        </div>
+                    </td>
+                    <td class="text-muted">T6/2026</td>
+                    <td><strong>6</strong></td>
+                    <td><strong>14.800.000đ</strong></td>
+                    <td><span class="status-pill pending-light">Chờ xử lý</span></td>
+                    <td><a href="#" class="action-btn pay-now"><i class="far fa-paper-plane"></i> Thanh toán ngay</a></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+
+</div>
+
+<div class="finance-modal" id="finance-modal" aria-hidden="true">
+    <div class="finance-modal__backdrop" data-finance-close></div>
+    <div class="finance-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="finance-modal-title">
+        <button class="finance-modal__close" type="button" aria-label="Đóng" data-finance-close>&times;</button>
+        <h3 id="finance-modal-title" class="finance-modal__title">Thanh toán cho chủ nhà</h3>
+
+        <div class="finance-modal__summary">
+            <div>
+                <div class="finance-modal__label">Chủ nhà</div>
+                <div class="finance-modal__name" id="finance-modal-host">Lê Thị Hoa</div>
+            </div>
+            <div>
+                <div class="finance-modal__label">Số tiền</div>
+                <div class="finance-modal__amount" id="finance-modal-amount">14.800.000đ</div>
+            </div>
+        </div>
+
+        <div class="finance-modal__grid">
+            <div class="finance-modal__item">
+                <span class="finance-modal__label">Kỳ thanh toán</span>
+                <strong id="finance-modal-period">T6/2026</strong>
+            </div>
+            <div class="finance-modal__item">
+                <span class="finance-modal__label">Số đơn</span>
+                <strong id="finance-modal-orders">6</strong>
+            </div>
+            <div class="finance-modal__item finance-modal__item--full">
+                <span class="finance-modal__label">Ghi chú</span>
+                <strong id="finance-modal-note">Đây là form con để duyệt và gửi thanh toán cho chủ nhà.</strong>
+            </div>
+        </div>
+
+        <div class="finance-modal__actions">
+            <button class="finance-modal__button finance-modal__button--secondary" type="button" data-finance-close>Hủy</button>
+            <button class="finance-modal__button finance-modal__button--primary" type="button" id="finance-modal-submit">Xác nhận thanh toán</button>
+        </div>
+    </div>
+</div>

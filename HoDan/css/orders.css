@@ -1,0 +1,281 @@
+/* Orders Page Styles */
+.orders-container {
+    padding: 30px;
+}
+
+.orders-header {
+    margin-bottom: 25px;
+}
+
+.orders-header h2 {
+    font-size: 24px;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.orders-header p {
+    font-size: 14px;
+    color: #777;
+}
+
+/* Stats Cards */
+.orders-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.stat-card {
+    padding: 16px;
+    border-radius: 8px;
+    text-align: center;
+    border: 2px solid #ddd;
+    background: white;
+}
+
+.stat-card.total {
+    border-color: #999;
+}
+
+.stat-card.pending {
+    border-color: #ff9800;
+    background: #fff8f0;
+}
+
+.stat-card.confirmed {
+    border-color: #4caf50;
+    background: #f1f8f4;
+}
+
+.stat-card.completed {
+    border-color: #2196f3;
+    background: #f0f7ff;
+}
+
+.stat-label {
+    font-size: 12px;
+    color: #666;
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+
+.stat-number {
+    font-size: 28px;
+    font-weight: 700;
+    color: #333;
+}
+
+.stat-card.pending .stat-number {
+    color: #ff9800;
+}
+
+.stat-card.confirmed .stat-number {
+    color: #4caf50;
+}
+
+.stat-card.completed .stat-number {
+    color: #2196f3;
+}
+
+/* Filter Tabs */
+.filter-tabs {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+}
+
+.filter-btn {
+    padding: 8px 16px;
+    border: 1px solid #ddd;
+    background: white;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 500;
+    color: #666;
+    transition: all 0.3s ease;
+}
+
+.filter-btn:hover {
+    border-color: #4caf50;
+    color: #4caf50;
+}
+
+.filter-btn.active {
+    background: #4caf50;
+    color: white;
+    border-color: #4caf50;
+}
+
+/* Orders Table */
+.orders-table-wrapper {
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+.orders-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.orders-table thead {
+    background: #4caf50;
+    color: white;
+}
+
+.orders-table th {
+    padding: 15px;
+    text-align: left;
+    font-weight: 600;
+    font-size: 16px;
+    color: white;
+}
+
+.orders-table td {
+    padding: 10px;
+    border-bottom: 1px solid #f0f0f0;
+    font-size: 16px;
+}
+
+.orders-table tbody tr:hover {
+    background: #f9f9f9;
+}
+
+.time-badge {
+    display: inline-block;
+    background: #c8e6c9;
+    color: #2e7d32;
+    padding: 6px 10px;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 12px;
+    margin-bottom: 8px;
+}
+
+.service-name {
+    color: #666;
+    font-size: 12px;
+}
+
+.customer-name {
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 3px;
+}
+
+.customer-phone {
+    font-size: 12px;
+    color: #999;
+}
+
+.badge {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.badge-success {
+    background: #e8f5e9;
+    color: #2e7d32;
+}
+
+.badge-warning {
+    background: #fff3e0;
+    color: #e65100;
+}
+
+.badge-danger {
+    background: #ffebee;
+    color: #c62828;
+}
+
+/* Action Buttons */
+.btn-action {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+    margin-right: 5px;
+    transition: all 0.3s ease;
+}
+
+.btn-view {
+    background: #2196f3;
+    color: white;
+}
+
+.btn-view:hover {
+    background: #1976d2;
+}
+
+.btn-confirm {
+    background: #4caf50;
+    color: white;
+}
+
+.btn-confirm:hover {
+    background: #388e3c;
+}
+
+.btn-reject {
+    background: #f44336;
+    color: white;
+}
+
+.btn-reject:hover {
+    background: #d32f2f;
+}
+
+.btn-complete {
+    background: #2196f3;
+    color: white;
+}
+
+.btn-complete:hover {
+    background: #1976d2;
+}
+
+.btn-call {
+    background: #ff9800;
+    color: white;
+}
+
+.btn-call:hover {
+    background: #f57c00;
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+    .orders-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .orders-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .orders-table {
+        font-size: 12px;
+    }
+
+    .orders-table th,
+    .orders-table td {
+        padding: 16px;
+    }
+
+    .btn-action {
+        padding: 4px 8px;
+        font-size: 11px;
+    }
+}

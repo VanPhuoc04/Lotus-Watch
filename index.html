@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Làng Quê Tour - Chọn Vai Trò</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #4caf50;
+            --secondary: #2e7d32;
+            --bg-color: #f4f7f6;
+            --card-bg: #ffffff;
+            --text-dark: #333333;
+            --text-light: #777777;
+            --shadow: 0 10px 30px rgba(0,0,0,0.08);
+            --transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(135deg, #e8f5e9 0%, #c8e6c9 100%);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            color: var(--text-dark);
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 3rem;
+            animation: fadeInDown 0.8s ease-out;
+        }
+
+        .header h1 {
+            font-size: 2.5rem;
+            color: var(--secondary);
+            margin-bottom: 0.5rem;
+            font-weight: 700;
+        }
+
+        .header p {
+            color: var(--text-light);
+            font-size: 1.1rem;
+        }
+
+        .portal-container {
+            display: flex;
+            gap: 2rem;
+            max-width: 1200px;
+            width: 100%;
+            padding: 0 2rem;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .portal-card {
+            background: var(--card-bg);
+            border-radius: 20px;
+            width: 320px;
+            padding: 2.5rem 2rem;
+            text-align: center;
+            text-decoration: none;
+            color: var(--text-dark);
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+            animation: fadeInUp 0.8s ease-out forwards;
+            opacity: 0;
+        }
+
+        .portal-card:nth-child(1) { animation-delay: 0.1s; }
+        .portal-card:nth-child(2) { animation-delay: 0.2s; }
+        .portal-card:nth-child(3) { animation-delay: 0.3s; }
+
+        .portal-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: var(--primary);
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform 0.4s ease;
+        }
+
+        .portal-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 35px rgba(76, 175, 80, 0.2);
+        }
+
+        .portal-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .icon-wrapper {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            background: rgba(76, 175, 80, 0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.5rem;
+            transition: var(--transition);
+        }
+
+        .icon-wrapper i {
+            font-size: 2rem;
+            color: var(--primary);
+            transition: var(--transition);
+        }
+
+        .portal-card:hover .icon-wrapper {
+            background: var(--primary);
+        }
+
+        .portal-card:hover .icon-wrapper i {
+            color: white;
+            transform: scale(1.1);
+        }
+
+        .portal-card h2 {
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .portal-card p {
+            color: var(--text-light);
+            font-size: 0.95rem;
+            line-height: 1.5;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .footer {
+            margin-top: 4rem;
+            color: var(--text-light);
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>Làng Quê Tour</h1>
+        <p>Hệ thống quản lý du lịch sinh thái</p>
+    </div>
+
+    <div class="portal-container">
+        <!-- Khách Hàng -->
+        <a href="KhachHang/html/index.html" class="portal-card">
+            <div class="icon-wrapper">
+                <i class="fas fa-compass"></i>
+            </div>
+            <h2>Khách Hàng</h2>
+            <p>Trải nghiệm và đặt tour du lịch, khám phá vẻ đẹp làng quê chân thực.</p>
+        </a>
+
+        <!-- Hộ Dân -->
+        <a href="HoDan/html/indexHoDan.html" class="portal-card">
+            <div class="icon-wrapper">
+                <i class="fas fa-house-user"></i>
+            </div>
+            <h2>Hộ Dân</h2>
+            <p>Quản lý dịch vụ, theo dõi đơn hàng và doanh thu từ homestay của bạn.</p>
+        </a>
+
+        <!-- Admin -->
+        <a href="admin/html/index.html" class="portal-card">
+            <div class="icon-wrapper">
+                <i class="fas fa-shield-halved"></i>
+            </div>
+            <h2>Quản Trị Viên</h2>
+            <p>Kiểm duyệt hệ thống, quản lý người dùng và theo dõi báo cáo toàn diện.</p>
+        </a>
+    </div>
+
+    <div class="footer">
+        &copy; 2026 Làng Quê Tour. All rights reserved.
+    </div>
+
+</body>
+</html>

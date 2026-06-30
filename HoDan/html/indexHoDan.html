@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tổng Quan - Làng Quê Tour Hộ Dân</title>
+    <link rel="stylesheet" href="/HoDan/css/indexHoDan.css">
+    <link rel="stylesheet" href="/HoDan/css/orders.css">
+    <link rel="stylesheet" href="/HoDan/css/services.css">
+    <link rel="stylesheet" href="/HoDan/css/finance.css">
+    <link rel="stylesheet" href="/HoDan/css/reviews.css">
+    <link rel="stylesheet" href="/HoDan/css/profile.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+    <header class="topbar">
+        <div class="topbar-brand">
+            <img src="/admin/hinh/Logo.png" alt="Logo" class="topbar-logo">
+            <span>Làng Quê Tour</span>
+        </div>
+
+        <div class="topbar-actions">
+            <button class="icon-button" type="button" aria-label="Thông báo">
+                <i class="fas fa-bell"></i>
+                <span class="notification-dot"></span>
+            </button>
+
+            <div class="topbar-divider"></div>
+
+            <div class="user-profile">
+                <div class="avatar">N</div>
+                <div class="user-meta">
+                    <strong>Nguyễn Văn A</strong>
+                    <span>Hộ Dân</span>
+                </div>
+            </div>
+
+            <div class="topbar-divider"></div>
+
+            <button class="icon-button" type="button" aria-label="Đăng xuất">
+                <i class="fas fa-sign-out-alt"></i>
+            </button>
+        </div>
+    </header>
+
+    <div class="admin-layout">
+        <aside class="sidebar">
+            <ul class="menu">
+                <li><a href="index.html"><i class="fas fa-home"></i> Tổng Quan</a></li>
+                <li><a href="orders.html"><i class="fas fa-shopping-cart"></i> Quản Lý Đơn Hàng</a></li>
+                <li><a href="services.html"><i class="fas fa-briefcase"></i> Quản Lý Dịch Vụ</a></li>
+                <li><a href="finance.html"><i class="fas fa-chart-line"></i> Ví & Doanh Thu</a></li>
+                <li><a href="reviews.html"><i class="fas fa-star"></i> Xem Đánh Giá</a></li>
+                <li><a href="profile.html"><i class="fas fa-user-circle"></i> Thông Tin Cá Nhân</a></li>
+            </ul>
+        </aside>
+
+        <main id="main-content" class="main-content">
+
+        <div class="content">
+            <div class="welcome-header">
+                <h2>👋 Chúc họ dân một ngày mua may bán đắt!</h2>
+            </div>
+
+            <!-- Alert Box -->
+            <div class="alert-box">
+                <div class="alert-content">
+                    <span class="alert-icon">⚠️</span>
+                    <span class="alert-text"><strong>Chủ ý:</strong> Có 2 đơn đặt môn ngay mai đang chờ thêm xác nhận để khách yên tâm</span>
+                </div>
+                <button class="btn-confirm">Xác nhận ngay</button>
+            </div>
+
+            <!-- Stats Cards -->
+            <div class="stats-grid-new">
+                <div class="stat-card orange">
+                    <div class="stat-icon">⚠️</div>
+                    <div class="stat-title">ĐƠN CHỜ DUYỆT</div>
+                    <div class="stat-value">2 Đơn</div>
+                </div>
+                <div class="stat-card green">
+                    <div class="stat-icon">👤</div>
+                    <div class="stat-title">KHÁCH ĐẾN HÔM NAY</div>
+                    <div class="stat-value">5 Người</div>
+                </div>
+                <div class="stat-card blue">
+                    <div class="stat-icon">💰</div>
+                    <div class="stat-title">DOANH THU THÁNG NÀY</div>
+                    <div class="stat-value">4.500.000 ₫</div>
+                </div>
+            </div>
+
+            <!-- Schedule Section -->
+            <div class="schedule-container">
+                <h3>📅 Lịch phục vụ hôm nay (12/06/2026)</h3>
+                <div class="schedule-list">
+                    <div class="schedule-item">
+                        <div class="schedule-time">11:30</div>
+                        <div class="schedule-details">
+                            <div class="schedule-room">🏠 1 Lầu mấn cá lịnh bông điện điện</div>
+                            <div class="schedule-customer">👤 Tên khách: Nguyễn Văn Phước</div>
+                            <div class="schedule-note">Ghi chú: Không ăn cay</div>
+                        </div>
+                        <button class="btn-call">Gọi khách</button>
+                    </div>
+                    <div class="schedule-item">
+                        <div class="schedule-time">18:00</div>
+                        <div class="schedule-details">
+                            <div class="schedule-room">🏠 2 Phần Cá lóc nướng trui</div>
+                            <div class="schedule-customer">👤 Tên khách: Chị Lan</div>
+                            <div class="schedule-note">Ghi chú:</div>
+                        </div>
+                        <button class="btn-call">Gọi khách</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </main>
+    </div>
+
+    <script src="/HoDan/js/indexHoDan.js"></script>
+    <script src="/HoDan/js/orders.js"></script>
+    <script src="/HoDan/js/services.js"></script>
+    <script src="/HoDan/js/finance.js"></script>
+    <script src="/HoDan/js/reviews.js"></script>
+    <script src="/HoDan/js/profile.js"></script>
+
+
+</body>
+</html>

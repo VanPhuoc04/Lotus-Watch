@@ -1,0 +1,141 @@
+<div class="orders-container">
+    <div class="orders-header">
+        <h2>📋 Quản Lý Đơn Đặt Hàng</h2>
+        <p>Quản lý tất cả đơn đặt món và dịch vụ của khách hàng</p>
+    </div>
+
+    <!-- Stats Cards -->
+    <div class="orders-stats">
+        <div class="stat-card total">
+            <div class="stat-label">Tổng đơn</div>
+            <div class="stat-number">5</div>
+        </div>
+        <div class="stat-card pending">
+            <div class="stat-label">Chờ duyệt</div>
+            <div class="stat-number">1</div>
+        </div>
+        <div class="stat-card confirmed">
+            <div class="stat-label">Đã xác nhận</div>
+            <div class="stat-number">3</div>
+        </div>
+        <div class="stat-card completed">
+            <div class="stat-label">Hoàn thành</div>
+            <div class="stat-number">1</div>
+        </div>
+    </div>
+
+    <!-- Filter Tabs -->
+    <div class="filter-tabs">
+        <button class="filter-btn active" data-filter="all">Tất cả (5)</button>
+        <button class="filter-btn" data-filter="pending">Chờ duyệt (1)</button>
+        <button class="filter-btn" data-filter="confirmed">Đã xác nhận (3)</button>
+        <button class="filter-btn" data-filter="completed">Hoàn thành (1)</button>
+        <button class="filter-btn" data-filter="cancelled">Đã hủy</button>
+    </div>
+
+    <!-- Orders Table -->
+    <div class="orders-table-wrapper">
+        <table class="orders-table">
+            <thead>
+                <tr>
+                    <th>Thời gian</th>
+                    <th>Tên Dịch Vụ</th>
+                    <th>Dịch vụ</th>
+                    <th>Khách hàng</th>
+                    <th>Ghi chú</th>
+                    <th>Ngày</th>
+                    <th>Trạng thái</th>
+                    <th>Thao tác</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr class="order-row" data-status="confirmed">
+                    <td>
+                        <div class="time-badge">11:30</div>
+                    </td>
+                    <td>1 Phần Lẩu Mắm Cá Lình</td>
+                    <td>Món Ăn</td>
+                    <td>
+                        <div class="customer-name">Nguyễn Văn Phước</div>
+                        <div class="customer-phone">0901234567</div>
+                    </td>
+                    <td>Không ăn cay</td>
+                    <td>12/6/2026</td>
+                    <td><span class="badge badge-success">Hoàn thành</span></td>
+                    <td>
+                        <button class="btn-action btn-view">Xem</button>
+                    </td>
+                </tr>
+                <tr class="order-row" data-status="pending">
+                    <td>
+                        <div class="time-badge">18:00</div>
+                    </td>
+                    <td>1 Phần Cá Lóc Nướng Trui</td>
+                    <td>Món Ăn</td>
+                    <td>
+                        <div class="customer-name">Chị Lan</div>
+                        <div class="customer-phone">0912345678</div>
+                    </td>
+                    <td>—</td>
+                    <td>12/6/2026</td>
+                    <td><span class="badge badge-warning">Chờ duyệt</span></td>
+                    <td>
+                        <button class="btn-action btn-confirm">Xác nhận</button>
+                        <button class="btn-action btn-reject">Hủy</button>
+                    </td>
+                </tr>
+                <tr class="order-row" data-status="confirmed">
+                    <td>
+                        <div class="time-badge">12:00</div>
+                    </td>
+                    <td>1 Phần Gỏi Cuốn Tôm Thịt</td>
+                    <td>Món Ăn</td>
+                    <td>
+                        <div class="customer-name">Anh Minh</div>
+                        <div class="customer-phone">0923456789</div>
+                    </td>
+                    <td>Thêm tương ớt</td>
+                    <td>12/6/2026</td>
+                    <td><span class="badge badge-success">Đã xác nhận</span></td>
+                    <td>
+                        <button class="btn-action btn-complete">Hoàn thành</button>
+                    </td>
+                </tr>
+                <tr class="order-row" data-status="confirmed">
+                    <td>
+                        <div class="time-badge">19:30</div>
+                    </td>
+                    <td>2 Phần Cơm Tấm Suơn Bí Chả</td>
+                    <td>Món Ăn</td>
+                    <td>
+                        <div class="customer-name">Gia đình Trần</div>
+                        <div class="customer-phone">0934567890</div>
+                    </td>
+                    <td>—</td>
+                    <td>12/6/2026</td>
+                    <td><span class="badge badge-success">Đã xác nhận</span></td>
+                    <td>
+                        <button class="btn-action btn-complete">Hoàn thành</button>
+                    </td>
+                </tr>
+                <tr class="order-row" data-status="confirmed">
+                    <td>
+                        <div class="time-badge">13:00</div>
+                    </td>
+                    <td>Phòng Gỗ View Sông 2 Giường</td>
+                    <td>Chỗ Nghỉ</td>
+                    <td>
+                        <div class="customer-name">Chị Hương</div>
+                        <div class="customer-phone">0945678901</div>
+                    </td>
+                    <td>It mỡ</td>
+                    <td>12/6/2026</td>
+                    <td><span class="badge badge-success">Đã xác nhận</span></td>
+                    <td>
+                        <button class="btn-action btn-complete">Hoàn thành</button>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>

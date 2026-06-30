@@ -1,0 +1,101 @@
+<div class="coupons-page-header">
+    <div>
+        <h2 class="finance-title">Quản Lý Mã Giảm Giá</h2>
+        <p class="finance-subtitle">2 mã đang hoạt động</p>
+    </div>
+    <button class="btn-add-coupon"><i class="fas fa-plus"></i> Tạo mã mới</button>
+</div>
+
+<div class="coupons-grid">
+    <div class="coupon-card">
+        <div class="coupon-header">
+            <span class="status-pill success-light">Hoạt động</span>
+            <i class="fas fa-trash-alt delete-icon"></i>
+        </div>
+        <div class="coupon-code">ECO2026</div>
+        <div class="coupon-desc">Khuyến mãi Hè 2026</div>
+        <div class="coupon-value">20%</div>
+        <div class="coupon-min">Tối thiểu 1.000.000₫</div>
+        <div class="coupon-bar"><div class="bar-progress bg-success" style="width: 62%;"></div></div>
+        <div class="coupon-footer">
+            <span>312/500 đã dùng</span>
+            <span>HSD: 31/08/2026</span>
+        </div>
+    </div>
+
+    <div class="coupon-card">
+        <div class="coupon-header">
+            <span class="status-pill success-light">Hoạt động</span>
+            <i class="fas fa-trash-alt delete-icon"></i>
+        </div>
+        <div class="coupon-code">WELCOME50</div>
+        <div class="coupon-desc">Chào mừng thành viên mới</div>
+        <div class="coupon-value">đ50.000</div>
+        <div class="coupon-min">Tối thiểu 500.000₫</div>
+        <div class="coupon-bar"><div class="bar-progress bg-success" style="width: 87%;"></div></div>
+        <div class="coupon-footer">
+            <span>876/1000 đã dùng</span>
+            <span>HSD: 31/12/2026</span>
+        </div>
+    </div>
+
+    <div class="coupon-card expired">
+        <div class="coupon-header">
+            <span class="status-pill muted">Hết hạn</span>
+            <i class="fas fa-trash-alt delete-icon"></i>
+        </div>
+        <div class="coupon-code">SAPA30</div>
+        <div class="coupon-desc">Ưu đãi Sapa cuối tuần</div>
+        <div class="coupon-value">30%</div>
+        <div class="coupon-min">Tối thiểu 2.000.000₫</div>
+        <div class="coupon-bar"><div class="bar-progress bg-muted" style="width: 100%;"></div></div>
+        <div class="coupon-footer">
+            <span>200/200 đã dùng</span>
+            <span>HSD: 30/05/2026</span>
+        </div>
+    </div>
+</div>
+
+<!-- Modal Chi tiết Mã Giảm Giá -->
+<div id="couponModal" class="modal">
+    <div class="modal-content">
+        <div class="modal-header">
+            <h3>Chi Tiết Mã Giảm Giá</h3>
+            <span class="close-modal">&times;</span>
+        </div>
+        <div class="modal-body">
+            <div class="form-group">
+                <label>Mã Giảm Giá</label>
+                <input type="text" id="couponCode" class="form-input" readonly>
+            </div>
+            <div class="form-group">
+                <label>Mô Tả</label>
+                <input type="text" id="couponDesc" class="form-input">
+            </div>
+            <div class="form-row">
+                <div class="form-group">
+                    <label>Giá Trị Giảm</label>
+                    <input type="text" id="couponValue" class="form-input">
+                </div>
+                <div class="form-group">
+                    <label>Tối Thiểu</label>
+                    <input type="text" id="couponMin" class="form-input">
+                </div>
+            </div>
+            <div class="form-row">
+                <div class="form-group">
+                    <label>Số Lượng Sử Dụng</label>
+                    <input type="text" id="couponUsed" class="form-input" readonly>
+                </div>
+                <div class="form-group">
+                    <label>Hạn Sử Dụng</label>
+                    <input type="date" id="couponExpiry" class="form-input">
+                </div>
+            </div>
+        </div>
+        <div class="modal-footer">
+            <button class="btn-cancel">Hủy</button>
+            <button class="btn-save">Lưu Thay Đổi</button>
+        </div>
+    </div>
+</div>

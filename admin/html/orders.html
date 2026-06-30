@@ -1,0 +1,146 @@
+<div class="orders-header">
+        <div class="orders-title">
+            <h2>Quản Lý Đơn Hàng</h2>
+            <p>8 đơn hàng</p>
+        </div>
+        <div class="orders-actions">
+            <input type="text" class="orders-search" placeholder="Tìm đơn, khách hàng...">
+            <div class="orders-tabs">
+                <button class="order-tab active">Tất cả</button>
+                <button class="order-tab">Hoàn thành</button>
+                <button class="order-tab">Chờ xử lý</button>
+                <button class="order-tab">Đã huỷ</button>
+            </div>
+        </div>
+    </div>
+<div class="orders-card">
+    
+
+    <div class="table-container-inner">
+        <table class="orders-table">
+            <thead>
+                <tr>
+                    <th>MÃ ĐƠN</th>
+                    <th>KHÁCH HÀNG</th>
+                    <th>CHỦ NHÀ</th>
+                    <th>NGÀY</th>
+                    <th>TỔNG TIỀN</th>
+                    <th>TRẠNG THÁI</th>
+                    <th>THAO TÁC</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><div class="order-id">MVT-1<br>042</div></td>
+                    <td>
+                        <div class="user-meta-info">
+                            <strong>Phạm Thị Lan</strong>
+                            <span>+84 98 201 4321</span>
+                        </div>
+                    </td>
+                    <td>
+                        <div class="host-info">
+                            <div class="host-avatar">VH</div>
+                            <div class="user-meta-info">
+                                <strong>Nguyễn Văn Hùng</strong>
+                                <span>Sapa, Lào Cai</span>
+                            </div>
+                        </div>
+                    </td>
+                    <td class="date-col">27/06/2026</td>
+                    <td><strong>4.800.000₫</strong></td>
+                    <td><span class="status-pill success"><i class="fas fa-check-circle"></i> Hoàn thành</span></td>
+                    <td>
+                        <a href="#" class="action-btn view"><i class="fas fa-eye"></i> Xem</a>
+                        <a href="#" class="action-btn edit"><i class="fas fa-pen"></i> Sửa</a>
+                    </td>
+                </tr>
+                <tr>
+                    <td><div class="order-id">MVT-1<br>041</div></td>
+                    <td>
+                        <div class="user-meta-info">
+                            <strong>Trần Văn Minh</strong>
+                            <span>+84 77 001 5883</span>
+                        </div>
+                    </td>
+                    <td>
+                        <div class="host-info">
+                            <div class="host-avatar">TH</div>
+                            <div class="user-meta-info">
+                                <strong>Lê Thị Hoa</strong>
+                                <span>Mù Cang Chải</span>
+                            </div>
+                        </div>
+                    </td>
+                    <td class="date-col">27/06/2026</td>
+                    <td><strong>2.350.000₫</strong></td>
+                    <td><span class="status-pill pending"><i class="far fa-clock"></i> Chờ xử lý</span></td>
+                    <td>
+                        <a href="#" class="action-btn view"><i class="fas fa-eye"></i> Xem</a>
+                        <a href="#" class="action-btn edit"><i class="fas fa-pen"></i> Sửa</a>
+                    </td>
+                </tr>
+                <tr>
+                    <td><div class="order-id">MVT-1<br>040</div></td>
+                    <td>
+                        <div class="user-meta-info">
+                            <strong>Nguyễn Thị Thu</strong>
+                            <span>+84 88 120 7765</span>
+                        </div>
+                    </td>
+                    <td>
+                        <div class="host-info">
+                            <div class="host-avatar">VT</div>
+                            <div class="user-meta-info">
+                                <strong>Bùi Văn Tài</strong>
+                                <span>Đà Lạt, Lâm Đồng</span>
+                            </div>
+                        </div>
+                    </td>
+                    <td class="date-col">26/06/2026</td>
+                    <td><strong>7.200.000₫</strong></td>
+                    <td><span class="status-pill success"><i class="fas fa-check-circle"></i> Hoàn thành</span></td>
+                    <td>
+                        <a href="#" class="action-btn view"><i class="fas fa-eye"></i> Xem</a>
+                        <a href="#" class="action-btn edit"><i class="fas fa-pen"></i> Sửa</a>
+                    </td>
+                </tr>
+                <tr>
+                    <td><div class="order-id">MVT-1<br>039</div></td>
+                    <td>
+                        <div class="user-meta-info">
+                            <strong>Hoàng Đức Long</strong>
+                            <span>+84 91 234 5678</span>
+                        </div>
+                    </td>
+                    <td>
+                        <div class="host-info">
+                            <div class="host-avatar">TM</div>
+                            <div class="user-meta-info">
+                                <strong>Trần Thị Mây</strong>
+                                <span>Mai Châu, Hoà Bình</span>
+                            </div>
+                        </div>
+                    </td>
+                    <td class="date-col">26/06/2026</td>
+                    <td><strong>3.600.000₫</strong></td>
+                    <td><span class="status-pill cancel"><i class="fas fa-times-circle"></i> Đã huỷ</span></td>
+                    <td>
+                        <a href="#" class="action-btn view"><i class="fas fa-eye"></i> Xem</a>
+                        <a href="#" class="action-btn edit"><i class="fas fa-pen"></i> Sửa</a>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="orders-pagination">
+        <div class="page-info">Hiển thị 1–5 / 8</div>
+        <div class="page-numbers">
+            <button class="page-btn"><i class="fas fa-chevron-left"></i></button>
+            <button class="page-btn active">1</button>
+            <button class="page-btn">2</button>
+            <button class="page-btn"><i class="fas fa-chevron-right"></i></button>
+        </div>
+    </div>
+</div>

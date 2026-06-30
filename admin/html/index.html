@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tổng Quan - Làng Quê Tour Admin</title>
+    <link rel="stylesheet" href="/admin/css/index.css">
+    <link rel="stylesheet" href="/admin/css/users.css">
+    <link rel="stylesheet" href="/admin/css/orders.css">
+    <link rel="stylesheet" href="/admin/css/finance.css">
+    <link rel="stylesheet" href="/admin/css/approval.css">
+    <link rel="stylesheet" href="/admin/css/coupons.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+    <header class="topbar">
+        <div class="topbar-brand">
+            <img src="/admin/hinh/Logo.png" alt="Logo" class="topbar-logo">
+            <span>Làng Quê Tour</span>
+        </div>
+
+        <div class="topbar-actions">
+            <a href="../../index.html" class="icon-button" style="text-decoration: none; color: inherit; display: inline-flex; align-items: center; justify-content: center;" aria-label="Cổng chính" title="Trở về cổng chính">
+                <i class="fas fa-th"></i>
+            </a>
+            <div class="topbar-divider"></div>
+
+            <button class="icon-button" type="button" aria-label="Thông báo">
+                <i class="fas fa-bell"></i>
+                <span class="notification-dot"></span>
+            </button>
+
+            <div class="topbar-divider"></div>
+
+            <div class="user-profile">
+                <div class="avatar">N</div>
+                <div class="user-meta">
+                    <strong>Nguyễn Văn A</strong>
+                    <span>Admin</span>
+                </div>
+            </div>
+
+            <div class="topbar-divider"></div>
+
+            <button class="icon-button" type="button" aria-label="Đăng xuất">
+                <i class="fas fa-sign-out-alt"></i>
+            </button>
+        </div>
+    </header>
+
+    <div class="admin-layout">
+        <aside class="sidebar">
+            <ul class="menu">
+                <li><a href="index.html"><i class="fas fa-home"></i> Tổng Quan</a></li>
+                <li><a href="users.html"><i class="fas fa-users"></i> Quản Lý Người Dùng</a></li>
+                <li><a href="orders.html"><i class="fas fa-box"></i> Quản Lý Đơn Hàng</a></li>
+                <li><a href="finance.html"><i class="fas fa-wallet"></i> Tài Chính & Thanh Toán</a></li>
+                <li><a href="approval.html"><i class="fas fa-check-circle"></i> Kiểm Duyệt Dịch Vụ</a></li>
+                <li><a href="coupons.html"><i class="fas fa-tags"></i> Mã Giảm Giá</a></li>
+                <li><a href="settings.html"><i class="fas fa-cog"></i> Cài Đặt Thông Tin</a></li>
+            </ul>
+        </aside>
+
+        <main id="main-content" class="main-content">
+
+        <div class="content">
+            <div class="page-title">
+                <div>
+                    <h2>Tổng Quan Hệ Thống</h2>
+                    <p class="page-subtitle">Thứ Sáu, 27 tháng 6 năm 2026</p>
+                </div>
+                <button class="report-button" type="button">
+                    <i class="fas fa-download"></i> Xuất báo cáo
+                </button>
+            </div>
+
+            <div class="stats-grid">
+                <div class="card">
+                    <h3>TỔNG DOANH THU</h3>
+                    <div class="value">₫84.205.000</div>
+                    <p class="trend-up"><i class="fas fa-arrow-up"></i> +12.4% so với tháng trước</p>
+                </div>
+                <div class="card">
+                    <h3>ĐƠN HÀNG MỚI</h3>
+                    <div class="value">1.284</div>
+                    <p class="trend-up"><i class="fas fa-arrow-up"></i> +8.1% so với tháng trước</p>
+                </div>
+                <div class="card">
+                    <h3>CHỜ DUYỆT CHỦ NHÀ</h3>
+                    <div class="value">38</div>
+                    <p class="trend-warning"><i class="fas fa-exclamation-circle"></i> +5 mới hôm nay</p>
+                </div>
+            </div>
+
+            <!-- Biểu đồ (Chia 2 cột) -->
+            <div class="chart-grid">
+                <div class="card">
+                    <h3>Doanh Thu & Đơn Hàng</h3>
+                    <!-- Bọc canvas trong div có chiều cao cố định -->
+                    <div class="chart-box chart-box-line">
+                        <canvas id="revenueChart"></canvas>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3>Phân Bổ Đặt Phòng</h3>
+                    <!-- Tương tự cho biểu đồ tròn -->
+                    <div class="chart-box chart-box-donut">
+                        <canvas id="bookingChart"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <div class="table-container">
+                <h3>Giao Dịch Gần Đây</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>MÃ ĐƠN</th>
+                            <th>KHÁCH HÀNG</th>
+                            <th>CHỦ NHÀ</th>
+                            <th>NGÀY</th>
+                            <th>TỔNG TIỀN</th>
+                            <th>TRẠNG THÁI</th>
+                            <th>THAO TÁC</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>MVT-1042</td>
+                            <td>Phạm Thị Lan</td>
+                            <td>Nguyễn Văn Hùng</td>
+                            <td>27/06/2026</td>
+                            <td><strong>4.800.000₫</strong></td>
+                            <td><span class="badge success">Hoàn thành</span></td>
+                            <td><a class="table-link" href="#"><i class="fas fa-eye"></i> Xem</a></td>
+                        </tr>
+                        <tr>
+                            <td>MVT-1041</td>
+                            <td>Trần Văn Minh</td>
+                            <td>Lê Thị Hoa</td>
+                            <td>27/06/2026</td>
+                            <td><strong>2.350.000₫</strong></td>
+                            <td><span class="badge pending">Chờ xử lý</span></td>
+                            <td><a class="table-link" href="#"><i class="fas fa-eye"></i> Xem</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+        </main>
+    </div>
+
+    <script src="/admin/js/index.js"></script>
+    <script src="/admin/js/users.js"></script>
+    <script src="/admin/js/orders.js"></script>
+    <script src="/admin/js/finance.js"></script>
+    <script src="/admin/js/approval.js"></script>
+    <script src="/admin/js/coupons.js"></script>
+</body>
+</html>

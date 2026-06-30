@@ -1,0 +1,150 @@
+<div class="services-container">
+    <div class="services-header">
+        <h2>🎯 Quản Lý Dịch Vụ</h2>
+        <p>Quản lý món ăn và hoạt động của homestay</p>
+    </div>
+
+    <!-- Stats Cards -->
+    <div class="services-stats">
+        <div class="stat-card total">
+            <div class="stat-label">Tổng dịch vụ</div>
+            <div class="stat-number">7</div>
+        </div>
+        <div class="stat-card active">
+            <div class="stat-label">Đang phục vụ</div>
+            <div class="stat-number">7</div>
+        </div>
+        <div class="stat-card inactive">
+            <div class="stat-label">Tạm ngưng</div>
+            <div class="stat-number">0</div>
+        </div>
+        <div class="stat-card category">
+            <div class="stat-label">Danh mục</div>
+            <div class="stat-number">3</div>
+        </div>
+    </div>
+
+    <!-- Filter Tabs -->
+    <div class="filter-tabs">
+        <button class="filter-btn active" data-filter="all">Tất cả (7)</button>
+        <button class="filter-btn" data-filter="food">Món ăn (4)</button>
+        <button class="filter-btn" data-filter="experience">Trải nghiệm (1)</button>
+        <button class="filter-btn" data-filter="room">Chỗ nghỉ (2)</button>
+    </div>
+
+    <!-- Search & Add Button -->
+    <div class="services-toolbar">
+        <input type="text" class="search-input" placeholder="Tìm kiếm dịch vụ...">
+        <button class="btn-add-service">+ Thêm dịch vụ mới</button>
+    </div>
+
+    <!-- Services Table -->
+    <div class="services-table-wrapper">
+        <table class="services-table">
+            <thead>
+                <tr>
+                    <th>Mã SP</th>
+                    <th>Hình ảnh</th>
+                    <th>Tên dịch vụ</th>
+                    <th>Danh mục</th>
+                    <th>Giá</th>
+                    <th>Trạng thái</th>
+                    <th>Hành động</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr class="service-row" data-category="food">
+                    <td>CSO-MEN-001</td>
+                    <td><div class="service-image" style="width: 50px; height: 50px; background: url('https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=100&q=80') center/cover; border-radius: 50%;"</div></td>
+                    <td>Lẩu mắm cá lình bông điện điện</td>
+                    <td>Món ăn</td>
+                    <td>2.500.000 ₫</td>
+                    <td><span class="badge badge-active">Hoạt động</span></td>
+                    <td>
+                        <button class="btn-icon btn-view" title="Xem"><i class="fas fa-eye"></i></button>
+                        <button class="btn-icon btn-edit" title="Sửa"><i class="fas fa-edit"></i></button>
+                        <button class="btn-icon btn-delete" title="Xóa"><i class="fas fa-trash"></i></button>
+                    </td>
+                </tr>
+                <tr class="service-row" data-category="food">
+                    <td>CTZ-CLS-004</td>
+                    <td><div class="service-image" style="width: 50px; height: 50px; background: url('https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=100&q=80') center/cover; border-radius: 50%;"</div></td>
+                    <td>Cháo xuông hài sen</td>
+                    <td>Món ăn</td>
+                    <td>2.200.000 ₫</td>
+                    <td><span class="badge badge-inactive">Tạm ngưng</span></td>
+                    <td>
+                        <button class="btn-icon btn-view" title="Xem"><i class="fas fa-eye"></i></button>
+                        <button class="btn-icon btn-edit" title="Sửa"><i class="fas fa-edit"></i></button>
+                        <button class="btn-icon btn-delete" title="Xóa"><i class="fas fa-trash"></i></button>
+                    </td>
+                </tr>
+                <tr class="service-row" data-category="room">
+                    <td>GSK-SPT-005</td>
+                    <td><div class="service-image" style="width: 50px; height: 50px; background: url('https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=100&q=80') center/cover; border-radius: 50%;"</div></td>
+                    <td>Phòng Gỗ View Sông</td>
+                    <td>Chỗ nghỉ</td>
+                    <td>1.500.000 ₫</td>
+                    <td><span class="badge badge-active">Hoạt động</span></td>
+                    <td>
+                        <button class="btn-icon btn-view" title="Xem"><i class="fas fa-eye"></i></button>
+                        <button class="btn-icon btn-edit" title="Sửa"><i class="fas fa-edit"></i></button>
+                        <button class="btn-icon btn-delete" title="Xóa"><i class="fas fa-trash"></i></button>
+                    </td>
+                </tr>
+                <tr class="service-row" data-category="food">
+                    <td>MENU-002</td>
+                    <td><div class="service-image" style="width: 50px; height: 50px; background: url('https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=100&q=80') center/cover; border-radius: 50%;"</div></td>
+                    <td>Gỏi cuốn tôm thịt</td>
+                    <td>Món ăn</td>
+                    <td>800.000 ₫</td>
+                    <td><span class="badge badge-active">Hoạt động</span></td>
+                    <td>
+                        <button class="btn-icon btn-view" title="Xem"><i class="fas fa-eye"></i></button>
+                        <button class="btn-icon btn-edit" title="Sửa"><i class="fas fa-edit"></i></button>
+                        <button class="btn-icon btn-delete" title="Xóa"><i class="fas fa-trash"></i></button>
+                    </td>
+                </tr>
+                <tr class="service-row" data-category="food">
+                    <td>MENU-003</td>
+                    <td><div class="service-image" style="width: 50px; height: 50px; background: url('https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=100&q=80') center/cover; border-radius: 50%;"</div></td>
+                    <td>Cơm tấm suơn bí chả</td>
+                    <td>Món ăn</td>
+                    <td>1.200.000 ₫</td>
+                    <td><span class="badge badge-active">Hoạt động</span></td>
+                    <td>
+                        <button class="btn-icon btn-view" title="Xem"><i class="fas fa-eye"></i></button>
+                        <button class="btn-icon btn-edit" title="Sửa"><i class="fas fa-edit"></i></button>
+                        <button class="btn-icon btn-delete" title="Xóa"><i class="fas fa-trash"></i></button>
+                    </td>
+                </tr>
+                <tr class="service-row" data-category="experience">
+                    <td>EXP-001</td>
+                    <td><div class="service-image" style="width: 50px; height: 50px; background: url('https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=100&q=80') center/cover; border-radius: 50%;"</div></td>
+                    <td>Tour kayak sông Mekong</td>
+                    <td>Trải nghiệm</td>
+                    <td>3.000.000 ₫</td>
+                    <td><span class="badge badge-active">Hoạt động</span></td>
+                    <td>
+                        <button class="btn-icon btn-view" title="Xem"><i class="fas fa-eye"></i></button>
+                        <button class="btn-icon btn-edit" title="Sửa"><i class="fas fa-edit"></i></button>
+                        <button class="btn-icon btn-delete" title="Xóa"><i class="fas fa-trash"></i></button>
+                    </td>
+                </tr>
+                <tr class="service-row" data-category="room">
+                    <td>ROOM-002</td>
+                    <td><div class="service-image" style="width: 50px; height: 50px; background: url('https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=100&q=80') center/cover; border-radius: 50%;"</div></td>
+                    <td>Phòng mái tranh 1 giường</td>
+                    <td>Chỗ nghỉ</td>
+                    <td>1.000.000 ₫</td>
+                    <td><span class="badge badge-active">Hoạt động</span></td>
+                    <td>
+                        <button class="btn-icon btn-view" title="Xem"><i class="fas fa-eye"></i></button>
+                        <button class="btn-icon btn-edit" title="Sửa"><i class="fas fa-edit"></i></button>
+                        <button class="btn-icon btn-delete" title="Xóa"><i class="fas fa-trash"></i></button>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>

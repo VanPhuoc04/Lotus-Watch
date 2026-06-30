@@ -1,0 +1,162 @@
+
+<div class="page-title-section">
+    <div>
+        <h2 style="font-size: 24px; color: #333; margin-bottom: 0px;">Quản Lý Người Dùng</h2>
+        <p style="color: #777; font-size: 14px;">5 tài khoản trong hệ thống</p>
+    </div>
+    <button class="btn-add" id="btn-add-user"><i class="fas fa-plus"></i> Thêm người dùng</button>
+</div>
+
+<div class="card table-card">
+    <div class="filter-bar">
+        <input type="text" class="search-box" placeholder="Tìm theo tên, email...">
+        <div class="tabs">
+            <button class="tab active">Tất cả</button>
+            <button class="tab">Khách hàng</button>
+            <button class="tab">Chủ nhà</button>
+        </div>
+        <div class="results-count">5 kết quả</div>
+    </div>
+
+    <div class="table-container-inner">
+        <table class="data-table">
+            <thead>
+                <tr>
+                    <th>NGƯỜI DÙNG</th>
+                    <th>VAI TRÒ</th>
+                    <th>TRẠNG THÁI</th>
+                    <th>ĐƠN HÀNG</th>
+                    <th>CHI TIÊU</th>
+                    <th>NGÀY TẠO</th>
+                    <th>THAO TÁC</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr data-name="Phạm Thị Lan" data-email="lan.pham@gmail.com" data-phone="+84 98 201 4321" data-role="Khách hàng" data-status="Hoạt động" data-orders="8" data-spend="28.400.000₫" data-joined="15/01/2026" data-avatar="TL" data-color="#4caf50">
+                    <td>
+                        <div class="user-info">
+                            <div class="avatar-circle" style="background-color: #4caf50;">TL</div>
+                            <div>
+                                <div class="user-name">Phạm Thị Lan</div>
+                                <div class="user-email">lan.pham@gmail.com</div>
+                            </div>
+                        </div>
+                    </td>
+                    <td><span class="role-badge role-kh">Khách hàng</span></td>
+                    <td><span class="status-badge status-active">Hoạt động</span></td>
+                    <td><strong>8</strong></td>
+                    <td>28.400.000₫</td>
+                    <td>15/01/2026</td>
+                    <td><a href="#" class="action-link action-view">Xem</a> <a href="#" class="action-link action-lock">Khoá</a></td>
+                </tr>
+                <tr data-name="Nguyễn Văn Hùng" data-email="hung.nguyen@gmail.com" data-phone="+84 91 555 8899" data-role="Chủ nhà" data-status="Hoạt động" data-orders="42" data-spend="184.200.000₫" data-joined="03/02/2026" data-avatar="VH" data-color="#4caf50">
+                    <td>
+                        <div class="user-info">
+                            <div class="avatar-circle" style="background-color: #4caf50;">VH</div>
+                            <div>
+                                <div class="user-name">Nguyễn Văn Hùng</div>
+                                <div class="user-email">hung.nguyen@gmail.com</div>
+                            </div>
+                        </div>
+                    </td>
+                    <td><span class="role-badge role-cn">Chủ nhà</span></td>
+                    <td><span class="status-badge status-active">Hoạt động</span></td>
+                    <td><strong>42</strong></td>
+                    <td>184.200.000₫</td>
+                    <td>03/02/2026</td>
+                    <td><a href="#" class="action-link action-view">Xem</a> <a href="#" class="action-link action-lock">Khoá</a></td>
+                </tr>
+                <tr data-name="Trần Văn Minh" data-email="minh.tran@yahoo.com" data-phone="+84 90 123 7788" data-role="Khách hàng" data-status="Hoạt động" data-orders="3" data-spend="9.600.000₫" data-joined="20/03/2026" data-avatar="VM" data-color="#ffca28">
+                    <td>
+                        <div class="user-info">
+                            <div class="avatar-circle" style="background-color: #ffca28;">VM</div>
+                            <div>
+                                <div class="user-name">Trần Văn Minh</div>
+                                <div class="user-email">minh.tran@yahoo.com</div>
+                            </div>
+                        </div>
+                    </td>
+                    <td><span class="role-badge role-kh">Khách hàng</span></td>
+                    <td><span class="status-badge status-active">Hoạt động</span></td>
+                    <td><strong>3</strong></td>
+                    <td>9.600.000₫</td>
+                    <td>20/03/2026</td>
+                    <td><a href="#" class="action-link action-view">Xem</a> <a href="#" class="action-link action-lock">Khoá</a></td>
+                </tr>
+                <tr data-name="Lê Thị Hoa" data-email="hoa.le@gmail.com" data-phone="+84 97 888 2201" data-role="Chủ nhà" data-status="Bị khoá" data-orders="17" data-spend="67.800.000₫" data-joined="11/02/2026" data-avatar="TH" data-color="#388e3c">
+                    <td>
+                        <div class="user-info">
+                            <div class="avatar-circle" style="background-color: #388e3c;">TH</div>
+                            <div>
+                                <div class="user-name">Lê Thị Hoa</div>
+                                <div class="user-email">hoa.le@gmail.com</div>
+                            </div>
+                        </div>
+                    </td>
+                    <td><span class="role-badge role-cn">Chủ nhà</span></td>
+                    <td><span class="status-badge status-locked">Bị khoá</span></td>
+                    <td><strong>17</strong></td>
+                    <td>67.800.000₫</td>
+                    <td>11/02/2026</td>
+                    <td><a href="#" class="action-link action-view">Xem</a> <a href="#" class="action-link action-unlock">Mở khoá</a></td>
+                </tr>
+                <tr data-name="Nguyễn Văn Tài" data-email="tai.nguyen@gmail.com" data-phone="+84 93 456 1208" data-role="Chủ nhà" data-status="Chờ duyệt" data-orders="0" data-spend="0₫" data-joined="29/06/2026" data-avatar="NT" data-color="#2e7d32">
+                    <td>
+                        <div class="user-info">
+                            <div class="avatar-circle" style="background-color: #2e7d32;">NT</div>
+                            <div>
+                                <div class="user-name">Nguyễn Văn Tài</div>
+                                <div class="user-email">tai.nguyen@gmail.com</div>
+                            </div>
+                        </div>
+                    </td>
+                    <td><span class="role-badge role-cn">Chủ nhà</span></td>
+                    <td><span class="status-badge status-pending">Chờ duyệt</span></td>
+                    <td><strong>0</strong></td>
+                    <td>0₫</td>
+                    <td>29/06/2026</td>
+                    <td><a href="#" class="action-link action-view">Xem</a> <a href="#" class="action-link action-approve">Duyệt</a></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+
+<div class="user-modal" id="user-modal" aria-hidden="true">
+    <div class="user-modal__backdrop" data-modal-close></div>
+    <div class="user-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="user-modal-title">
+        <button class="user-modal__close" type="button" aria-label="Đóng" data-modal-close>&times;</button>
+        <h3 id="user-modal-title" class="user-modal__title">Thông tin người dùng</h3>
+
+        <div class="user-modal__summary">
+            <div class="user-modal__avatar" id="modal-avatar">TL</div>
+            <div>
+                <div class="user-modal__name" id="modal-name">Phạm Thị Lan</div>
+                <div class="user-modal__meta" id="modal-meta">Khách hàng · Hoạt động</div>
+            </div>
+        </div>
+
+        <div class="user-modal__grid">
+            <div class="user-modal__item">
+                <span class="user-modal__label"><i class="fa-regular fa-envelope"></i> Email</span>
+                <strong id="modal-email">lan.pham@gmail.com</strong>
+            </div>
+            <div class="user-modal__item">
+                <span class="user-modal__label"><i class="fa-regular fa-phone"></i> Số điện thoại</span>
+                <strong id="modal-phone">+84 98 201 4321</strong>
+            </div>
+            <div class="user-modal__item">
+                <span class="user-modal__label"><i class="fa-regular fa-clipboard"></i> Tổng đơn hàng</span>
+                <strong id="modal-orders">8 đơn</strong>
+            </div>
+            <div class="user-modal__item">
+                <span class="user-modal__label"><i class="fa-regular fa-wallet"></i> Chi tiêu</span>
+                <strong id="modal-spend">28.400.000₫</strong>
+            </div>
+            <div class="user-modal__item">
+                <span class="user-modal__label"><i class="fa-regular fa-clock"></i> Ngày tham gia</span>
+                <strong id="modal-joined">15/01/2026</strong>
+            </div>
+        </div>
+    </div>
+</div>

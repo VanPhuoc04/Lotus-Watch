@@ -1,0 +1,287 @@
+/* Các class Text và Background vừa được tách ra */
+.finance-title { font-size: 24px; color: #333; margin-bottom: 5px; }
+.finance-subtitle { color: #777; font-size: 14px; }
+.text-muted { color: #777; }
+
+/* Màu chữ cho thống kê */
+.text-success { color: #2e7d32; }
+.text-warning { color: #fbc02d; }
+.text-danger { color: #d81b60; }
+
+/* Màu nền cho thanh tiến trình */
+.bg-success { background-color: #2e7d32; }
+.bg-warning { background-color: #fbc02d; }
+.bg-danger { background-color: #d81b60; }
+
+/* Màu nền cho các avatar */
+.avatar-1 { background-color: #2e7d32; }
+.avatar-2 { background-color: #388e3c; }
+.avatar-3 { background-color: #4caf50; }
+
+/* Cấu trúc bọc biểu đồ */
+.chart-wrapper {
+    position: relative; 
+    height: 300px; 
+    width: 100%;
+}
+/* Header */
+.finance-content {
+    width: 100%;
+}
+
+.finance-page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    padding: 0 30px;
+    margin-top: 20px;
+}
+
+.btn-export {
+    background: #2e7d32;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 6px;
+    border: none;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.btn-export:hover { background: #1b5e20; }
+
+/* 4 Thẻ Thống kê & Thanh tiến trình */
+.finance-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 0 30px;
+    margin-bottom: 30px;
+}
+
+.finance-stat-card {
+    background: #fff;
+    padding: 24px;
+    border-radius: 12px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+}
+
+.stat-label {
+    font-size: 13px;
+    color: #888;
+    margin-bottom: 15px;
+}
+
+.stat-value {
+    font-size: 26px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.stat-bar {
+    height: 4px;
+    background: #f0f0f0;
+    border-radius: 2px;
+    overflow: hidden;
+}
+
+.stat-progress {
+    height: 100%;
+    border-radius: 2px;
+}
+
+/* Các Card dùng chung */
+.finance-chart-card, .table-card {
+    margin: 0 30px 30px 30px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+    background: #fff;
+    border-radius: 12px;
+}
+
+.card-title {
+    font-size: 16px;
+    padding: 20px;
+    margin: 0;
+    color: #333;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+/* Các Pill trạng thái màu nhạt */
+.status-pill.success-light {
+    background: #e8f5e9;
+    color: #2e7d32;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.status-pill.pending-light {
+    background: #fff8e1;
+    color: #f57c00;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* Nút thao tác dạng chữ */
+.action-btn.pay-now {
+    color: #2e7d32;
+    font-weight: 600;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+}
+.action-btn.pay-now:hover { color: #1b5e20; }
+
+/* Finance modal */
+.finance-modal {
+    position: fixed;
+    inset: 0;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 2100;
+    padding: 20px;
+}
+
+.finance-modal.is-open {
+    display: flex;
+}
+
+.finance-modal__backdrop {
+    position: absolute;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.48);
+}
+
+.finance-modal__dialog {
+    position: relative;
+    z-index: 1;
+    width: min(640px, 100%);
+    background: #fff;
+    border-radius: 22px;
+    box-shadow: 0 28px 90px rgba(0, 0, 0, 0.22);
+    padding: 28px;
+}
+
+.finance-modal__close {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    width: 42px;
+    height: 42px;
+    border: 0;
+    border-radius: 50%;
+    background: #f3f4f6;
+    color: #374151;
+    font-size: 30px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.finance-modal__title {
+    font-size: 22px;
+    color: #1f2937;
+    margin-bottom: 20px;
+    padding-right: 44px;
+}
+
+.finance-modal__summary {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    background: #f7faf7;
+    border: 1px solid #e8f0e8;
+    border-radius: 16px;
+    padding: 18px 20px;
+    margin-bottom: 18px;
+}
+
+.finance-modal__label {
+    font-size: 13px;
+    color: #6b7280;
+    margin-bottom: 6px;
+    display: block;
+}
+
+.finance-modal__name,
+.finance-modal__amount {
+    font-size: 18px;
+    font-weight: 700;
+    color: #111827;
+}
+
+.finance-modal__amount {
+    color: #2e7d32;
+}
+
+.finance-modal__grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.finance-modal__item {
+    background: #fafafa;
+    border: 1px solid #f0f0f0;
+    border-radius: 14px;
+    padding: 14px 16px;
+}
+
+.finance-modal__item strong {
+    display: block;
+    font-size: 16px;
+    color: #111827;
+}
+
+.finance-modal__item--full {
+    grid-column: 1 / -1;
+}
+
+.finance-modal__actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 22px;
+}
+
+.finance-modal__button {
+    border: 0;
+    border-radius: 10px;
+    padding: 10px 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.finance-modal__button--secondary {
+    background: #f3f4f6;
+    color: #374151;
+}
+
+.finance-modal__button--primary {
+    background: #2e7d32;
+    color: #fff;
+}
+
+@media (max-width: 640px) {
+    .finance-modal__dialog {
+        padding: 20px;
+        border-radius: 18px;
+    }
+
+    .finance-modal__summary,
+    .finance-modal__grid {
+        grid-template-columns: 1fr;
+        flex-direction: column;
+    }
+
+    .finance-modal__actions {
+        flex-direction: column;
+    }
+}
